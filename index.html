@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Project Eighteen — Divyanshi Bhandari</title>
+<link rel="icon" href="images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Fraunces:ital,wght@0,300;0,340;0,500;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="mast">
+  <div class="mast-inner">
+    <a class="brandmark" href="#top" aria-label="Project Eighteen home">
+      <img class="logo-img" src="images/logo-mark.png" alt="Project Eighteen logo">
+      <span class="brandmark-text">PROJECT<span> EIGHTEEN</span></span>
+    </a>
+    <nav class="mastnav">
+      <a href="#work">Work</a>
+      <a href="#/blog">Blog</a>
+      <a href="#/resume">Resumé</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ HOME VIEW ============ -->
+  <div id="view-home" class="view active">
+
+    <section id="top" class="cover">
+      <div class="cover-content wrap">
+        <h1 class="serif-display"><span>Built</span><span>In</span><span>Layers</span></h1>
+        <p class="cover-focus">Computational design<br>Architecture &middot; Interiors<br>Research &middot; Fabrication</p>
+        <a class="explore-link" href="#work">Explore &darr;</a>
+      </div>
+    </section>
+
+    <section class="section wrap">
+      <!-- Cover-page image spots: replace each <div class="hero-gallery-item"> with
+           <div class="hero-gallery-item"><img src="your-photo.jpg" alt="..." style="width:100%;height:100%;object-fit:cover;"></div> -->
+      <div class="hero-gallery" style="margin-top:0;">
+        <div class="hero-gallery-item"><img src="images/sculptural-benches.jpg" alt=""></div>
+        <div class="hero-gallery-item"><img src="images/spiral-skin.jpg" alt=""></div>
+        <div class="hero-gallery-item"><img src="images/cosmic-continuum.jpg" alt=""></div>
+        <div class="hero-gallery-item"><img src="images/aerial-topographies.jpg" alt=""></div>
+      </div>
+    </section>
+
+    <section id="about" class="section wrap">
+      <div class="about-grid">
+        <div>
+          <h2 class="about-serif-title">About</h2>
+          <p class="about-serif-sub">Divyanshi Bhandari</p>
+	<div class="about-collage" style="margin-top:20px;">
+	<div class="about-collage-item"><img src="images/portrait.png" alt=""></div> </div>
+        </div>
+        <div>
+          <div class="about-copy">
+            <p> Hi. This is <strong>Divyanshi Bhandari</strong>, an architect working across architecture, interiors, computational design and fabrication. <em>Creative in process, rigorous in detail, systematic in execution.</em></p>
+            <p>Trained as an architect (B.Arch, IES College of Architecture, 2025), she has taken work from concept to site at rat[LAB] Studio in Delhi, from parametric installations and custom furniture to technical drawings and on-site coordination, and has researched a human-centric proposal for India's new Antarctic research station.</p>
+          </div>
+          <a class="read-more-link" href="#work">Read more &rarr;</a>
+
+          <!-- Image collage: replace each <div class="about-collage-item"> with
+               <div class="about-collage-item"><img src="images/your-photo.jpg" style="width:100%;height:100%;object-fit:cover;border-radius:inherit;"></div> -->
+          <div class="about-collage" style="margin-top:40px;">
+            <div class="about-collage-item"><img src="images/statement-render.png" alt=""></div>
+            <div class="about-collage-item"><img src="images/Wall Artwork.png" alt=""></div>
+            <div class="about-collage-item"><img src="images/sculptural-console.jpg" alt=""></div>
+            <div class="about-collage-item"><img src="images/interlace.jpg" alt=""></div>
+          </div>
+
+          <dl class="facts" style="margin-top:40px;">
+            <div class="fact"><span class="dot" style="background:var(--coral)"></span><div class="fact-body"><dt>Based in</dt><dd>India</dd></div></div>
+            <div class="fact"><span class="dot" style="background:var(--blue)"></span><div class="fact-body"><dt>Focus</dt><dd>Computational design, architecture &amp; interiors</dd></div></div>
+            <div class="fact"><span class="dot" style="background:var(--gold)"></span><div class="fact-body"><dt>Status</dt><dd>Open to Work</dd></div></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="section wrap">
+      <div class="section-head">
+        <h2 class="section-title">Selected work</h2>
+        <p class="section-note">Academic and professional projects that shaped how the studio thinks. Click any project to read more.</p>
+      </div>
+      <div class="grid-cards" id="work-grid"></div>
+    </section>
+
+    <section id="contact" class="contact-panel">
+      <div class="wrap">
+        <div class="contact-grid">
+          <div>
+            <h2 class="contact-serif">Contact</h2>
+            <p class="contact-message" style="margin-top:24px;">Have an idea?<br>Let's make something considered.</p>
+            <a class="explore-link" href="mailto:divyanshibhandari18@gmail.com">Start a conversation &rarr;</a>
+          </div>
+          <div class="contact-details">
+            <div class="row"><span class="k">Email</span><a href="mailto:divyanshibhandari18@gmail.com">divyanshibhandari18@gmail.com</a></div>
+            <div class="row"><span class="k">Location</span><span>India &nbsp;/&nbsp; Open to collaborate</span></div>
+            <div class="row"><span class="k">Social</span><a href="#" target="_blank" rel="noopener">Instagram</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- ============ BLOG INDEX VIEW ============ -->
+  <div id="view-blog-index" class="view">
+    <section class="section wrap" style="border-bottom:none;">
+      <a class="back-link" href="#top">&larr; Back home</a>
+      <div class="section-head">
+        <h2 class="section-title">Journal</h2>
+        <p class="section-note">Notes on projects, process and everything in between.</p>
+      </div>
+      <div class="grid-cards" id="blog-grid"></div>
+    </section>
+  </div>
+
+  <!-- ============ RESUME VIEW ============ -->
+  <div id="view-resume" class="view">
+    <section class="section wrap" style="border-bottom:none;">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px; margin-bottom:36px;">
+        <a class="back-link" href="#top" style="margin-bottom:0;">&larr; Back home</a>
+        <a class="btn primary" href="resume.pdf" download>Download PDF</a>
+      </div>
+      <div class="resume-header">
+        <img class="resume-portrait" src="images/portrait.jpg" alt="Divyanshi Bhandari">
+        <p class="kicker"><span class="dot" style="background:var(--blue)"></span>Resumé</p>
+        <h1 class="detail-title">Divyanshi Bhandari</h1>
+        <p class="hero-sub" style="margin-bottom:0;">Architect. Creative in process, rigorous in detail, systematic in execution.</p>
+      </div>
+
+      <div class="resume-section">
+        <h3><span class="rdot" style="background:var(--coral)"></span>Experience</h3>
+        <div class="resume-item">
+          <div><p class="resume-role">Architect</p><p class="resume-org">rat[LAB] Studio, Delhi</p>
+            <ul class="resume-list">
+              <li>Architectural projects, Rhino, Grasshopper, parametric modelling and fabrication</li>
+              <li>Project workflows, client coordination, vendor management and execution</li>
+              <li>Team coordination, intern supervision and task delegation</li>
+              <li>Education vertical (EDU[LAB]): course development, website and backend coordination</li>
+              <li>Art projects, exhibitions, installations and event coordination</li>
+              <li>Editing and proofreading of <em>Parametric Minds</em> and <em>Filling the Void</em> by Sushant Verma</li>
+            </ul></div>
+          <p class="resume-period">Sept 2025 – Oct 2026</p>
+        </div>
+        <div class="resume-item">
+          <div><p class="resume-role">Intern</p><p class="resume-org">Nikhil Mahashur &amp; Associates, Mumbai</p>
+            <ul class="resume-list"><li>Hospitality and residential projects: working drawings, electrical layouts, concept drawings</li><li>Client meetings, presentations and design development</li></ul></div>
+          <p class="resume-period">Dec 2023 – May 2024</p>
+        </div>
+        <div class="resume-item">
+          <div><p class="resume-role">Freelance</p><p class="resume-org">Working drawings, concept development, services layouts (HVAC, plumbing, electrical)</p></div>
+          <p class="resume-period">2022 – Present</p>
+        </div>
+      </div>
+
+      <div class="resume-section">
+        <h3><span class="rdot" style="background:var(--sage)"></span>Education</h3>
+        <div class="resume-item"><div><p class="resume-role">Bachelor of Architecture (B.Arch)</p><p class="resume-org">IES College of Architecture</p></div><p class="resume-period">2025</p></div>
+        <div class="resume-item"><div><p class="resume-role">Senior Secondary (XII), Science</p><p class="resume-org">St. Patrick's Junior College, Agra (ISC)</p></div><p class="resume-period">2019</p></div>
+        <div class="resume-item"><div><p class="resume-role">Secondary (X)</p><p class="resume-org">St. Francis Convent School, Agra (CBSE)</p></div><p class="resume-period">2017</p></div>
+      </div>
+
+      <div class="resume-section">
+        <h3><span class="rdot" style="background:var(--blue)"></span>Skills &amp; software</h3>
+        <div class="skills-row">
+          <span class="skill-chip">Climatic &amp; structural analysis</span><span class="skill-chip">Construction detailing</span><span class="skill-chip">Physical model making</span><span class="skill-chip">Architectural journalism</span><span class="skill-chip">Parametric &amp; algorithmic design</span><span class="skill-chip">Laser cutting</span><span class="skill-chip">Team management</span><span class="skill-chip">Research &amp; analysis</span>
+        </div>
+        <div class="skills-row" style="margin-top:14px;">
+          <span class="skill-chip">AutoCAD</span><span class="skill-chip">Revit</span><span class="skill-chip">Rhino + Grasshopper</span><span class="skill-chip">SketchUp</span><span class="skill-chip">Enscape</span><span class="skill-chip">D5 Render</span><span class="skill-chip">QGIS</span><span class="skill-chip">Photoshop</span><span class="skill-chip">Illustrator</span><span class="skill-chip">InDesign</span><span class="skill-chip">MS Office</span>
+        </div>
+      </div>
+
+      <div class="resume-section">
+        <h3><span class="rdot" style="background:var(--gold)"></span>Research, courses &amp; competitions</h3>
+        <ul class="resume-list">
+          <li><strong>Research:</strong> Developing India's New Antarctic Research Station: Human-Centric Design in Inhumane Environment</li>
+          <li><strong>Courses:</strong> Parametric Installation; Theory of Digital Design (Parametricism); QGIS Mapping; Digital Thinking: A Primer (NPTEL); Project Management</li>
+          <li><strong>Competitions:</strong> HUDCO 2020–2022; INTACH Temple documentation 2020 (featured at deulkathan, IESCOA); Bandra Pavilion: Vantage Point</li>
+        </ul>
+      </div>
+
+      <div class="resume-section" style="margin-bottom:0;">
+        <h3><span class="rdot" style="background:var(--coral)"></span>Contact</h3>
+        <p class="detail-copy" style="margin:0;">divyanshibhandari18@gmail.com &nbsp;·&nbsp; +91 70600 63033</p>
+      </div>
+    </section>
+  </div>
+
+</main>
+
+<footer class="wrap">
+  <div class="footer-grid" style="padding-top:22px;">
+    <div class="footer-brand">
+      <img class="logo-img" src="images/logo-mark.png" alt="Project Eighteen logo">
+      <div class="footer-brand-text">Project Eighteen<span class="thin">Divyanshi Bhandari</span></div>
+    </div>
+    <div class="footer-contact">
+      <a href="mailto:divyanshibhandari18@gmail.com">divyanshibhandari18@gmail.com</a>
+      <a href="tel:+917060063033">+91 70600 63033</a>
+      <a href="#" target="_blank" rel="noopener">@project.eighteen on Instagram</a>
+    </div>
+  </div>
+  <p class="colophon">
+    <span>© Project Eighteen, 2026.</span>
+  </p>
+</footer>
+
+<script src="projects/projects.js"></script>
+<script src="blog/posts.js"></script>
+<script>
+// ---------------------------------------------------------------
+// CONTENT DATA
+// Projects and blog posts are separate HTML files, not listed here.
+// See projects/template.html + projects/projects.js and blog/template.html + blog/posts.js.
+// ---------------------------------------------------------------
+
+const ACCENTS = { coral: 'var(--coral)', sage: 'var(--sage)', blue: 'var(--blue)', gold: 'var(--gold)' };
+
+const I = n => 'images/' + n + '.jpg';   // images/<name>.jpg
+
+// Blog posts are NOT listed here. Each post is its own HTML file inside the
+// /blog folder, and blog/posts.js is the index that lists them on this page.
+// See blog/template.html and blog/posts.js for how to add a new one.
+
+// ---------------------------------------------------------------
+// RENDERING
+// ---------------------------------------------------------------
+
+function dotColor(name) { return ACCENTS[name] || ACCENTS.coral; }
+
+// Projects are separate HTML files in /projects, listed in projects/projects.js,
+// so adding a project never requires editing this file. See projects/template.html.
+function renderWorkGrid() {
+  const grid = document.getElementById('work-grid');
+  grid.innerHTML = PROJECTS_LIST.map(p => `
+    <a class="card" href="projects/${p.file}">
+      <div class="card-figure photo"><img loading="lazy" src="${I(p.cover)}" alt="${p.title}"></div>
+      <div class="card-body">
+        <p class="card-tag"><span class="dot" style="background:${dotColor(p.accent)}"></span>${p.tag}</p>
+        <h3 class="card-title">${p.title}</h3>
+        <p class="card-blurb">${p.blurb}</p>
+        <span class="card-cta">View project &rarr;</span>
+      </div>
+    </a>
+  `).join('') + `<div class="card empty">More work is on the way.</div>`;
+}
+
+// Blog posts are separate HTML files listed in blog/posts.js, so adding a
+// new post never requires editing this file. See blog/template.html.
+function renderBlogGrid() {
+  const grid = document.getElementById('blog-grid');
+  const cycle = ['gold', 'coral', 'blue', 'sage'];
+  if (!POSTS_LIST.length) { grid.innerHTML = `<div class="card empty">The first post is coming soon.</div>`; return; }
+  grid.innerHTML = POSTS_LIST.map((post, i) => `
+    <a class="card" href="blog/${post.file}">
+      <div class="card-body" style="padding-top:22px;">
+        <p class="card-tag"><span class="dot" style="background:${dotColor(cycle[i % cycle.length])}"></span>${post.date}</p>
+        <h3 class="card-title">${post.title}</h3>
+        <p class="card-blurb">${post.excerpt}</p>
+        <span class="card-cta">Read post &rarr;</span>
+      </div>
+    </a>
+  `).join('');
+}
+
+
+// ---------------------------------------------------------------
+// ROUTER
+// ---------------------------------------------------------------
+
+const VIEWS = ['view-home', 'view-blog-index', 'view-resume'];
+
+function showView(id) {
+  VIEWS.forEach(v => document.getElementById(v).classList.toggle('active', v === id));
+}
+
+function route() {
+  const hash = window.location.hash || '';
+
+  if (hash === '#/blog') {
+    showView('view-blog-index');
+    window.scrollTo(0, 0);
+  } else if (hash === '#/resume') {
+    showView('view-resume');
+    window.scrollTo(0, 0);
+  } else {
+    showView('view-home');
+    const anchor = hash.replace('#', '');
+    if (anchor && anchor !== 'top') {
+      requestAnimationFrame(() => {
+        const el = document.getElementById(anchor);
+        if (el) el.scrollIntoView({ behavior: 'smooth' });
+      });
+    } else {
+      window.scrollTo(0, 0);
+    }
+  }
+  updateHeaderStyle();
+}
+
+// The nav sits transparently over the cover photo on the home page, and turns
+// solid (white bg, dark text) once the cover has scrolled past, or on any
+// other page (which start with white content right at the top).
+function updateHeaderStyle() {
+  const header = document.querySelector('header.mast');
+  const homeActive = document.getElementById('view-home').classList.contains('active');
+  const cover = document.querySelector('.cover');
+  if (!homeActive || !cover) {
+    header.classList.add('solid');
+    return;
+  }
+  const rect = cover.getBoundingClientRect();
+  const stillOverCover = rect.bottom > header.offsetHeight + 8;
+  header.classList.toggle('solid', !stillOverCover);
+}
+
+renderWorkGrid();
+renderBlogGrid();
+window.addEventListener('hashchange', route);
+window.addEventListener('scroll', updateHeaderStyle, { passive: true });
+window.addEventListener('resize', updateHeaderStyle);
+route();
+</script>
+
+</body>
+</html>
