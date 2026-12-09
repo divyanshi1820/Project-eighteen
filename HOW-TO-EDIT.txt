@@ -1,0 +1,20 @@
+HOW TO EDIT YOUR SITE  (you never need to touch index.html for new work)
+
+ADD A PROJECT
+ 1. Copy projects/template.html, rename it (e.g. projects/my-house.html).
+ 2. Edit the title, text, facts and gallery inside it (comments in the file explain).
+ 3. Put photos in images/ (lowercase, dashes, .jpg).
+ 4. Add one entry to projects/projects.js (copy an existing block: title, tag,
+    blurb, cover photo name without .jpg, accent colour, file name).
+    Order in projects.js = order on the home page.
+
+ADD A BLOG POST
+ 1. Copy blog/template.html, rename it, write your post.
+ 2. Add one entry to blog/posts.js (title, date, excerpt, file).
+
+CHANGE A PHOTO     Replace the file in images/ with the same name.
+CHANGE THE LOGO    Replace images/logo-mark.png and images/favicon.png.
+CHANGE FONTS/COLOURS   assets/style.css (colours are at the very top).
+CHANGE HOME TEXT   index.html: search for the heading (e.g. "about-serif-title").
+RESUME             index.html (search RESUME VIEW) + replace resume.pdf.
+NAV LINKS          Same links appear in index.html and each blog/ and projects/ file.
