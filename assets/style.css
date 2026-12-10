@@ -407,3 +407,19 @@
 
   .brandmark .logo-img { width: 48px; height: 48px; padding: 7px; box-sizing: border-box; flex: none; border-radius: 6px; background: #fff; display: block; }
   .footer-brand .logo-img { width: 44px; height: 44px; flex: none; border-radius: 4px; display: block; }
+
+  /* ---------- Project tags + case-study sections ---------- */
+  .proj-sub { color: var(--grey); font-size: 1.05rem; margin: -18px 0 28px; }
+  .tag-rows { display: flex; flex-direction: column; gap: 10px; margin: 0 0 32px; }
+  .tag-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+  .tag-label { width: 104px; flex: none; font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--grey); }
+  .chip { border: 1px solid var(--line); border-radius: 999px; padding: 5px 13px; font-size: 0.78rem; color: var(--black); }
+  .facts-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 18px; margin: 28px 0 8px; }
+  .proj-section { margin-top: 72px; }
+  .proj-section h2 { font-weight: 600; font-size: clamp(1.4rem, 2.6vw, 1.8rem); letter-spacing: -0.01em; margin: 0 0 16px; }
+  .proj-section .detail-copy { max-width: 72ch; }
+  .gallery.tight { margin-top: 28px; }
+  .g-item a { display: block; cursor: zoom-in; }
+  @media (max-width: 560px) { .tag-label { width: 100%; } }
+  .back-link { display: flex; width: fit-content; }
+
