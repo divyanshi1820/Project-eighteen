@@ -419,6 +419,16 @@
   .proj-section h2 { font-weight: 600; font-size: clamp(1.4rem, 2.6vw, 1.8rem); letter-spacing: -0.01em; margin: 0 0 16px; }
   .proj-section .detail-copy { max-width: 72ch; }
   .gallery.tight { margin-top: 28px; }
+
+  /* ---------- Zone details (senses, technology, capacity) ---------- */
+  .zone-specs { display: grid; grid-template-columns: 110px 1fr; gap: 10px 20px; margin: 22px 0 0; max-width: 72ch; font-size: 0.92rem; }
+  .zone-specs dt { font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--grey); padding-top: 3px; }
+  .zone-specs dd { margin: 0; color: var(--grey); }
+  @media (max-width: 560px) { .zone-specs { grid-template-columns: 1fr; gap: 2px; } .zone-specs dd { margin-bottom: 12px; } }
+  .proj-section .aside { float: right; width: min(300px, 36%); margin: 4px 0 18px 32px; }
+  .gallery.tight { clear: both; }
+  @media (max-width: 700px) { .proj-section .aside { float: none; width: min(320px, 100%); margin: 0 0 18px; } }
+
   .g-item a { display: block; cursor: zoom-in; }
   @media (max-width: 560px) { .tag-label { width: 100%; } }
   .back-link { display: flex; width: fit-content; }
